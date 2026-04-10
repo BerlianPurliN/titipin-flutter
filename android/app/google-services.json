@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "414567630237",
+    "project_id": "titipin-project",
+    "storage_bucket": "titipin-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:414567630237:android:e0bbde940ab79cb1f15b74",
+        "android_client_info": {
+          "package_name": "com.example.titipin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSbdTzh77r9ICGceP-VBnAtiC99Khv87E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

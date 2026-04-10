@@ -1,0 +1,38 @@
+name: titipin
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  cloud_firestore: ^6.2.0
+  firebase_auth: ^6.3.0
+  firebase_core: ^4.6.0
+  flutter:
+    sdk: flutter
+  flutter_animate: ^4.5.2
+  flutter_launcher_icons: ^0.14.4
+  intl: ^0.20.2
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/logo-titipin.png
+  web:
+    generate: true
+    image_path: assets/logo-titipin.png
+    background_color: "#ffffff"
+    theme: "#ffffff"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
